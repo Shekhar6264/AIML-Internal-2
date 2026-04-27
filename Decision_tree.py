@@ -15,8 +15,7 @@ models = {
     "DT": DecisionTreeClassifier(max_depth=3),
     "RF": RandomForestClassifier(n_estimators=50),
     "Bag": BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=3)),
-    "Boost": AdaBoostClassifier(),
-    "SVC": SVC(probability=True),   # 🔥 added
+    "Boost": AdaBoostClassifier(),  
     "Stack": StackingClassifier(
         estimators=[
             ('dt', DecisionTreeClassifier(max_depth=3)),
